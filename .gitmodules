@@ -82,9 +82,9 @@
 	path = quorum
 	url = https://github.com/max578/quorum
 	branch = main
-[submodule "survkit"]
-	path = survkit
-	url = https://github.com/max578/survkit
+[submodule "survestimand"]
+	path = survestimand
+	url = https://github.com/max578/survestimand
 	branch = main
 [submodule "terroir"]
 	path = terroir
