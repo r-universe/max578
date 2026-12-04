@@ -30,6 +30,10 @@
 	path = flexyBayes
 	url = https://github.com/max578/flexyBayes
 	branch = main
+[submodule "flexySelect"]
+	path = flexySelect
+	url = https://github.com/max578/flexySelect
+	branch = main
 [submodule "gpfield"]
 	path = gpfield
 	url = https://github.com/max578/gpfield
